@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Survey</title>
+    <style>
+      div {
+        border: 1px solid;
+        padding-left: 10px;
+      }
+    </style>
+</head>
+<body>
+ <form>
+    <h1>Simple Survey</h1>
+    <div>
+        <h2>Part 1: Basic Information</h2>
+        <label>Name :</label>
+        <input type="text" name="text" id="text">
+        <br><br>
+        <label>Email :</label>
+        <input type="email" name="email" id="email">
+        <br><br>
+    </div>
+    <br>
+    <div>
+        <h2>Part 2: Preferences</h2>
+        <label>What is your favorite hobby?</label>
+        <input type="text" name="hobby" id="hobby" placeholder="E.g Reading, Sports">
+        <br><br>
+        <label>Do you like surveys?</label>
+        <br>
+        <input type="radio" value="yes" id="yes" name="choice" selected>
+        <label>Yes</label>
+        <br>
+        <input type="radio" value="no" id="no"  name="choice">
+        <label>No</label>
+        <br><br>
+        <label>Which topics are you interested in?(Check all that apply)</label>
+        <br>
+        <input type="checkbox" name="technology" id="checkbox">
+        <label>Technology</label>
+        <br>
+        <input type="checkbox" name="sports" id="sports">
+        <label>Sports</label>
+        <br>
+        <input type="checkbox" name="music" id="music">
+        <label>Music</label>
+        <br>
+        <input type="checkbox" name="travel" id="travel">
+        <label>Travel</label>
+        <br><br>
+    </div>
+    <br>
+    <div>
+        <h1>Part 3: Comments</h1>
+        <label>Any comments or suggestions?</label>
+        <br>
+        <textarea rols="30" cols="30"></textarea>
+        <br><br>
+    </div>
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+ </form>
+</body>
+</html>

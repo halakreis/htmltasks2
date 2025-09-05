@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables with colspan and rowspan</title>
+    <style>
+        table, th , td {
+            border: 1px solid;
+        }
+        #table2 {
+            text-align: center;
+        }
+        #hello{
+            padding-left: 10px;
+        }
+        #what{
+            text-align: left;
+            padding-left: 10px;
+        }
+        
+    </style>
+</head>
+<body>
+ <h1>Employees - Project Information</h1>  
+ <table>
+    <tr>
+        <th>Manager Name</th>
+        <th>Employee Name</th>
+        <th>Project Name</th>
+    </tr>
+    <tr>
+        <td rowspan="3">Alice Johnson </td>
+        <td>John Smith</td>
+        <td rowspan="3">Website Redesign</td>
+    </tr>
+    <tr>
+        <td>Sara Parker</td>
+    </tr>
+    <tr>
+        <td>Kim Lee</td>
+    </tr>
+    <tr>
+        <td rowspan="3">Bob Anderson </td>
+        <td>Anne Brown</td>
+        <td rowspan="3">Marketing Campaign</td>
+    </tr>
+    <tr>
+        <td>Mike Davis</td>
+    </tr>
+    <tr>
+        <td>James Wilson</td>
+    </tr>
+     <tr>
+        <td rowspan="3">Carol White</td>
+        <td>David Clark</td>
+        <td rowspan="3">Mobile App development</td>
+    </tr>
+    <tr>
+        <td>Emma Mark</td>
+    </tr>
+    <tr>
+        <td>Chris green</td>
+    </tr>
+ </table>
+  <h1>Drinks Table</h1>  
+ <table width="90%" id="table2">
+    <tr>
+        <th rowspan="4" colspan="3">Drinks</th>
+        <th colspan="8">coffee</th>
+    </tr>
+    <tr>
+        <td rowspan="3" >Tea </td>
+        <td>Green Tea</td>
+        
+    </tr>
+    <tr>
+        <td>Black Tea</td>
+    </tr>
+    <tr>
+        <td>Hebal Tea</td>
+    </tr>
+ </table>
+ <h1>Drinks Table</h1>
+  <table width="20%">
+    <tr>
+        <th colspan="2" rowspan="5" id="what">Drinks</th>
+    </tr>
+    <tr></tr>
+    <tr></tr>
+    <tr></tr>
+    <tr></tr>
+    <tr>
+        <td rowspan="5" id="hello">Coffee</td>
+        <td rowspan="5" id="hello">Tea</td>    
+    </tr>
+    <tr></tr>
+    <tr></tr>
+    <tr></tr>
+    <tr></tr>
+ </table>
+</body>
+</html>

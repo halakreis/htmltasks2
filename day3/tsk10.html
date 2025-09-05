@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        table, th, td{
+            border: 1px solid;
+        }
+    </style>
+</head>
+<body>
+ <form>
+   <h1>Student Registration Form</h1>
+   <p>Welcome to the Student Registration Form. Please fill out the form  below :)</p>
+   <h2>Personal Information</h2>
+   <label>Full Name :</label>
+   <input type="text" name="fullname" id="fullname" required>
+   <br><br>
+   <label>Email :</label>
+   <input type="email" name="email" id="email" required>
+   <br><br>
+   <label>Date Of Birth :</label>
+   <input type="date" name="date" id="date" required>
+   <br><br>
+   <label>Gender:</label>
+   <input type="radio" name="gender" id="female" value="female">
+   <label for="female">Female</label>
+   <input type="radio" name="gender" id="male" value="male">
+   <label for="male">Male</label>
+   <br><br><br>
+   <h2>Course Selection</h2>
+   <p>Please select the courses you want to enroll to.</p>
+   <input type="checkbox" name="mathematics" id="math">
+   <label>Course 1: Mathematics</label>
+   <br>
+   <input type="checkbox" name="computer" id="computer">
+   <label>Course 2: Computer Science</label>
+   <br>
+   <input type="checkbox" name="physics" id="physics">
+   <label>Course 3: Physics</label>
+   <br><br>
+   <button type="submit">Submit</button>
+   <button type="reset">Reset</button>
+   <br><br><br>
+   <h2>Available Courses</h2>
+   <table>
+    <tr>
+        <th>Course ID</th>
+        <th>Course Name</th>
+        <th>Instructor</th>
+        <th>Duration</th>
+    </tr>
+    <tr>
+        <td>101</td>
+        <td>Mathematics</td>
+        <td>Dr.Smith</td>
+        <td>6 months</td>
+    </tr>
+    <tr>
+        <td>102</td>
+        <td>Computer Science</td>
+        <td>Dr.Lee</td>
+        <td>6 months</td>
+    </tr>
+    <tr>
+        <td>103</td>
+        <td>Physics</td>
+        <td>Dr.Johnson</td>
+        <td>6 months</td>
+    </tr>
+   </table>
+ </form>
+</body>
+</html>
